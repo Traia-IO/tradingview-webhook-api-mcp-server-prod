@@ -1,0 +1,6 @@
+# This directory contains MongoDB X.509 certificates
+# Actual certificate files are ignored by .gitignore for security
+# Place your certificate files here:
+# - *.pem files (certificate + private key)
+# - *.crt files (certificate only)
+# - *.key files (private key only) 
